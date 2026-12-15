@@ -69,3 +69,5 @@ xiromeritis@github:~$ ./whoami hua:dit
 <div align="center">
   <img alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=Xiromeritis&theme=tokyonight"/>
 </div>
+
+<img src="koi/koi.gif" width="256" alt="My koi" />
