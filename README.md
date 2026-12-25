@@ -6,6 +6,9 @@ xiromeritis@github:~$ ./whoami hua:dit
 
 `~ BSc Candidate @ Department of Informatics & Telematics, Harokopio University of Athens`
 
+<!-- afterglow:start -->
+<!-- afterglow:end -->
+
 ## Tech Stack
 
 <div align="center">
