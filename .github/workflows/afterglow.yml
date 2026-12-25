@@ -24,7 +24,7 @@ jobs:
       - uses: raelsei/afterglow@v3
         with:
           shape: planet
-          feed: https://your.site/rss.xml
+        # feed: https://your.site/rss.xml
 
       # Images first, so the README never points at files that are not there yet.
       - uses: peaceiris/actions-gh-pages@v4
