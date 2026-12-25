@@ -1,0 +1,46 @@
+name: afterglow
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: afterglow
+  cancel-in-progress: true
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: raelsei/afterglow@v3
+        with:
+          shape: planet
+          feed: https://your.site/rss.xml
+
+      # Images first, so the README never points at files that are not there yet.
+      - uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./afterglow
+          publish_branch: output
+          force_orphan: true
+          commit_message: "afterglow: redraw"
+
+      - name: Commit the README when it changed
+        run: |
+          git diff --quiet README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "afterglow: redraw"
+          git pull --rebase
+          git push
