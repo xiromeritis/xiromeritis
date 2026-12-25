@@ -23,8 +23,19 @@ jobs:
 
       - uses: raelsei/afterglow@v3
         with:
-          shape: planet
-        # feed: https://your.site/rss.xml
+          shape: planet # change to torus for the spinning donut
+          # feed: https://your.site/rss.xml # uncomment with a real RSS/Atom URL for posts
+          # density: compact # optional: makes every pane about half height
+          layout: |
+            year
+            whoami activity
+            posts langs
+            top neofetch
+            pinned contribs
+            prs clock
+            releases trends
+            log
+            bar
 
       # Images first, so the README never points at files that are not there yet.
       - uses: peaceiris/actions-gh-pages@v4
