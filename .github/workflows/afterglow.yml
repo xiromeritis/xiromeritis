@@ -32,10 +32,11 @@ jobs:
           whoami: |
             dimitris
             retro enthusiast
+            
             bsc @ dithua - loading...
           layout: |
-            year | whoami
-            langs
+            year
+            whoami | langs
             clock | activity
 
       # Images first, so the README never points at files that are not there yet.
