@@ -28,14 +28,14 @@ jobs:
           accent: "#ff6b1a"
           effects: crt         # none | crt | typing | both
           shape: knot
-          density: compact
           timezone: Europe/Athens
           whoami: |
             dimitris
             [INFO] Building gr.hua.dit:bsc-informatics-and-telematics 2027-ACTIVE [compiling]
           layout: |
             year
-            whoami | langs
+            whoami
+             | langs
             clock | activity
 
       # Images first, so the README never points at files that are not there yet.
