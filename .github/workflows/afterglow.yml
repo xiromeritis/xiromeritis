@@ -29,12 +29,11 @@ jobs:
           layout: |
             year
             whoami activity
-            posts langs
-            top neofetch
-            pinned contribs
+            langs
+            neofetch
+            pinned
             prs clock
             releases trends
-            log
             bar
 
       # Images first, so the README never points at files that are not there yet.
