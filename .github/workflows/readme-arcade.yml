@@ -18,7 +18,6 @@ jobs:
       - name: Generate arcade SVG
         uses: ECD5A/README-Arcade@v1
         with:
-          user: xiromeritis
           mode: lifegrid
           speed: normal
 
