@@ -29,6 +29,10 @@ jobs:
           theme: amber
           effects: crt
           timezone: Europe/Athens
+          whoami: |
+            Dimitris
+            Systems tinkerer
+            Somewhere on Earth
           layout: |
             year | clock
                  | activity
