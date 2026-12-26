@@ -23,17 +23,16 @@ jobs:
 
       - uses: raelsei/afterglow@v3
         with:
+        # feed: https://your.site/rss.xml # uncomment with a real RSS/Atom URL for posts
+          theme: amber         # phosphor | amber | ice | github
+          accent: "#ff6b1a"
+          effects: crt         # none | crt | typing | both
           shape: knot
-          # feed: https://your.site/rss.xml # uncomment with a real RSS/Atom URL for posts
           density: compact
-          theme: amber
-          effects: crt
           timezone: Europe/Athens
           whoami: |
             dimitris
-            retro enthusiast
-            
-            bsc @ dithua - loading...
+            [INFO] Building gr.hua.dit:bsc-informatics-and-telematics 2027-ACTIVE [compiling]
           layout: |
             year
             whoami | langs
