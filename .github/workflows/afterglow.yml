@@ -35,7 +35,7 @@ jobs:
           layout: |
             year
             whoami
-             | langs
+            langs |
             clock | activity
 
       # Images first, so the README never points at files that are not there yet.
