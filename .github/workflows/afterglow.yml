@@ -25,11 +25,14 @@ jobs:
         with:
           shape: knot
           # feed: https://your.site/rss.xml # uncomment with a real RSS/Atom URL for posts
-          # density: compact # optional: makes every pane about half height
+          density: compact
+          theme: amber
+          effects: crt
+          timezone: Europe/Athens
           layout: |
-            year
+            year | clock
+                 | activity
             langs
-            clock | activity
 
       # Images first, so the README never points at files that are not there yet.
       - uses: peaceiris/actions-gh-pages@v4
