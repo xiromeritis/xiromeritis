@@ -26,7 +26,7 @@ jobs:
         # feed: https://your.site/rss.xml # uncomment with a real RSS/Atom URL for posts
           theme: amber         # phosphor | amber | ice | github
           accent: "#ff6b1a"
-          effects: both         # none | crt | typing | both
+          effects: crt typing         # none | crt | typing
           shape: knot
           timezone: Europe/Athens
           whoami: |
