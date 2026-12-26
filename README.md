@@ -1,11 +1,3 @@
-## About Me
-
-```bash
-xiromeritis@github:~$ ./whoami hua:dit
-```
-
-`~ BSc Candidate @ Department of Informatics & Telematics, Harokopio University of Athens`
-
 <!-- afterglow:start -->
 <p>
 <a href="https://www.linkedin.com/in/dimitrios-xiromeritis/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xiromeritis/xiromeritis/output/year-ea116cc0-dark.svg"><img src="https://raw.githubusercontent.com/xiromeritis/xiromeritis/output/year-ea116cc0-light.svg" width="820" alt="A spinning ASCII trefoil knot made of xiromeritis&#39;s contributions over the last year: weeks along the knot, days around its tube, busier days raised and brighter. Opens linkedin.com/in/dimitrios-xiromeritis." align="top"></picture></a><br clear="all">
@@ -71,12 +63,6 @@ xiromeritis@github:~$ ./whoami hua:dit
       </td>
     </tr>
   </table>
-</div>
-
-## Stats
-
-<div align="center">
-  <img alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=Xiromeritis&theme=tokyonight"/>
 </div>
 
 <img src="koi/koi.gif" width="256" alt="My koi" />
