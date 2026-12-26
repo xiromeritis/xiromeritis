@@ -30,13 +30,13 @@ jobs:
           effects: crt
           timezone: Europe/Athens
           whoami: |
-            Dimitris
-            Systems tinkerer
-            Somewhere on Earth
+            dimitris
+            retro enthusiast
+            bsc @ dithua - loading...
           layout: |
-            year | clock
-                 | activity
+            year | whoami
             langs
+            clock | activity
 
       # Images first, so the README never points at files that are not there yet.
       - uses: peaceiris/actions-gh-pages@v4
